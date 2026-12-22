@@ -17,6 +17,12 @@ Lösungsblatt und Lehrkraftcode sind nicht Teil dieses Repositorys; Lehrkräfte 
 
 ## Was ist neu?
 
+**Version 1.2** (22.12.2026)
+
+- Alle Bilder neu und deutlich realistischer: Tatort, Türterminal, Eiscafé, Gegenstände.
+- Observationsfotos zeigen jetzt lebensechte Figuren in fotografierten Räumen.
+- Bildnachweis ergänzt.
+
 **Version 1.1** (22.12.2026)
 
 - Personen an der Fallwand lassen sich antippen: Personenakte mit Observationsfoto.
@@ -42,7 +48,7 @@ Konzept und Umsetzung: Arne Loewenich, Gymnasium Siegburg Alleestraße. Lizenz: 
 
 | Motiv | Urheber und Lizenz |
 |---|---|
-| Tisch im SV-Raum, Türterminal mit Handy, Eiscafé, vier Gegenstände und vier Rückenansichten der Verdächtigen, Schreibtisch | Eigene 3D-Renderings (Blender/Cycles, KI-gestützt), Arne Loewenich, CC BY-NC-SA 4.0 |
+| Tisch im SV-Raum, Türterminal mit Handy, Eiscafé, vier Gegenstände und vier Rückenansichten der Verdächtigen, Schreibtisch | Eigene 3D-Renderings (Blender/Cycles, KI-gestützt), Arne Loewenich, CC BY-NC-SA 4.0. Fototexturen, Panoramen und gescannte Gegenstände: Poly Haven und ambientCG; Figuren: MakeHuman (alle gemeinfrei, CC0): [polyhaven.com](https://polyhaven.com/license), [ambientcg.com](https://docs.ambientcg.com/license/), [makehumancommunity.org](http://www.makehumancommunity.org) |
 | Stadtplan (schematisch), Belege, Chats, Protokolle | Eigene Grafik, Arne Loewenich, CC BY-NC-SA 4.0 |
 
 Fremde Fotos oder Marken sind nicht enthalten.
