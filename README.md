@@ -1,0 +1,39 @@
+# Das letzte Alibi
+
+Ein Detektivspiel für 1 bis 30 Jugendliche ab etwa 16 Jahren, Dauer rund 60 Minuten. Siegburg, Juni 2027: Kurz vor dem Abiball ist die Stufenkasse leer. Vier Leute hatten Zugang, und alle vier verschweigen etwas. Fünf Akten müssen auf iPads untersucht und miteinander verknüpft werden. Am großen Display laufen Briefing, Lagebesprechungen, Tatzeit und Anklage zusammen.
+
+[Impressum und Datenschutz](https://loew-gsa.github.io/das-letzte-alibi-spiel/impressum.html)
+
+**Spielen:** [https://loew-gsa.github.io/das-letzte-alibi-spiel/](https://loew-gsa.github.io/das-letzte-alibi-spiel/) öffnen oder die HTML-Datei herunterladen und offline im Browser starten. Der Startbildschirm fragt, ob das Gerät „Ermittlerakte“ (iPad) oder „Einsatzzentrale“ (Display) sein soll. Direkt geht es mit `#ipad` und `#display`.
+
+- Teilnehmerzahl am Display einstellen, die Verteilung wird vorgeschlagen. Auch allein spielbar.
+- Ab 16 Personen werden die Akten geteilt: zwei Teams, verschiedene Beweisstücke, gemeinsamer Abschluss.
+- Eine Person leitet die Ermittlung. Ab 7 Personen gibt es auf Wunsch geheime Rollen.
+- Keine Verbindung zwischen den Geräten nötig, keine Anmeldung, keine Tracker.
+
+Der Fall, das „Gymnasium an der Sieg“, alle Personen, die Bankfiliale am Markt, das „Eiscafé Bellini“, die „Papeterie Lindner“ und das „Eventforum Siegaue“ sind frei erfunden. Ähnlichkeiten wären Zufall. Siegburg dient nur als Kulisse, der Stadtplan ist eine schematische Eigenzeichnung.
+
+Lösungsblatt und Lehrkraftcode sind nicht Teil dieses Repositorys; Lehrkräfte können sie bei Arne Loewenich erfragen.
+
+## Lizenz
+
+Konzept und Umsetzung: Arne Loewenich, Gymnasium Siegburg Alleestraße. Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de). Erstellt mit Unterstützung von KI (Claude, Anthropic); inhaltlich geprüft und verantwortet von Arne Loewenich. Nicht unter dieser Lizenz: die eingebetteten Schriften (SIL Open Font License 1.1).
+
+## Bildnachweise
+
+| Motiv | Urheber und Lizenz |
+|---|---|
+| Tisch im SV-Raum, Türterminal mit Handy, Eiscafé, vier Gegenstände der Verdächtigen, Schreibtisch | Eigene 3D-Renderings (Blender/Cycles, KI-gestützt), Arne Loewenich, CC BY-NC-SA 4.0 |
+| Stadtplan (schematisch), Belege, Chats, Protokolle | Eigene Grafik, Arne Loewenich, CC BY-NC-SA 4.0 |
+
+Fremde Fotos oder Marken sind nicht enthalten.
+
+## Schriften
+
+- Bebas Neue: Copyright 2019 The Bebas Neue Project Authors (https://github.com/dharmatype/Bebas-Neue)
+- Courier Prime: Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime)
+- IBM Plex Sans: Copyright 2019 IBM Corp. All rights reserved (with Reserved Font Name “Plex”)
+- IBM Plex Mono: Copyright 2017 IBM Corp. All rights reserved (with Reserved Font Name “Plex”)
+- Caveat: Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+Alle unter der [SIL Open Font License 1.1](https://openfontlicense.org/). Der vollständige Lizenztext liegt im Spiel unter „Schriftlizenzen“.
