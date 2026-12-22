@@ -15,6 +15,25 @@ Der Fall, das „Gymnasium an der Sieg“, alle Personen, die Bankfiliale am Mar
 
 Lösungsblatt und Lehrkraftcode sind nicht Teil dieses Repositorys; Lehrkräfte können sie bei Arne Loewenich erfragen.
 
+## Was ist neu?
+
+**Version 1.1** (22.12.2026)
+
+- Personen an der Fallwand lassen sich antippen: Personenakte mit Observationsfoto.
+- Beweise an der Fallwand lassen sich öffnen, sobald ihre Akte gelöst ist.
+- Verdachtsbarometer in jeder Lagebesprechung, mit Rückblick am Ende.
+- Zwei anonyme Anrufe während der Spurensuche. Nicht jeder Hinweis stimmt.
+- Neu als Extra: ein Verhör mit drei Fragen.
+- Neu als Extra: eine Urkunde zum Drucken.
+- QR-Code für die iPads direkt auf dem Startbildschirm des Displays.
+- Lagebesprechungen ohne Zeitdruck: Die 30-Sekunden-Uhr ist weg.
+- Am Display öffnet sich beim Antippen keine Google-Suche mehr.
+- Ruhigerer Hintergrund der Fallwand, „Uhr“ bei Zeitangaben ergänzt.
+
+**Version 1.0** (22.12.2026)
+
+- Erste Fassung: fünf Akten, Lagebesprechungen, geheime Rollen, 1 bis 30 Personen.
+
 ## Lizenz
 
 Konzept und Umsetzung: Arne Loewenich, Gymnasium Siegburg Alleestraße. Lizenz: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de). Erstellt mit Unterstützung von KI (Claude, Anthropic); inhaltlich geprüft und verantwortet von Arne Loewenich. Nicht unter dieser Lizenz: die eingebetteten Schriften (SIL Open Font License 1.1).
@@ -23,7 +42,7 @@ Konzept und Umsetzung: Arne Loewenich, Gymnasium Siegburg Alleestraße. Lizenz: 
 
 | Motiv | Urheber und Lizenz |
 |---|---|
-| Tisch im SV-Raum, Türterminal mit Handy, Eiscafé, vier Gegenstände der Verdächtigen, Schreibtisch | Eigene 3D-Renderings (Blender/Cycles, KI-gestützt), Arne Loewenich, CC BY-NC-SA 4.0 |
+| Tisch im SV-Raum, Türterminal mit Handy, Eiscafé, vier Gegenstände und vier Rückenansichten der Verdächtigen, Schreibtisch | Eigene 3D-Renderings (Blender/Cycles, KI-gestützt), Arne Loewenich, CC BY-NC-SA 4.0 |
 | Stadtplan (schematisch), Belege, Chats, Protokolle | Eigene Grafik, Arne Loewenich, CC BY-NC-SA 4.0 |
 
 Fremde Fotos oder Marken sind nicht enthalten.
