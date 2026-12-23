@@ -1,11 +1,12 @@
 # Das letzte Alibi
 
-Ein Detektivspiel für 1 bis 30 Jugendliche ab etwa 16 Jahren, Dauer rund 60 Minuten. Siegburg, Juni 2027: Kurz vor dem Abiball ist die Stufenkasse leer. Vier Leute hatten Zugang, und alle vier verschweigen etwas. Fünf Akten müssen auf iPads untersucht und miteinander verknüpft werden. Am großen Display laufen Briefing, Lagebesprechungen, Tatzeit und Anklage zusammen.
+Ein Detektivspiel für 1 bis 30 Jugendliche ab etwa 16 Jahren, Dauer rund 60 Minuten. **Vier verschiedene Fälle**, eine Fallnummer entscheidet. Siegburg, Juni 2027: Kurz vor dem Abiball ist die Stufenkasse leer. Vier Leute hatten Zugang, und alle vier verschweigen etwas. Fünf Akten müssen auf iPads untersucht und miteinander verknüpft werden. Am großen Display laufen Briefing, Lagebesprechungen, Tatzeit und Anklage zusammen.
 
 [Impressum und Datenschutz](https://loew-gsa.github.io/das-letzte-alibi-spiel/impressum.html)
 
 **Spielen:** [https://loew-gsa.github.io/das-letzte-alibi-spiel/](https://loew-gsa.github.io/das-letzte-alibi-spiel/) öffnen oder die HTML-Datei herunterladen und offline im Browser starten. Der Startbildschirm fragt, ob das Gerät „Ermittlerakte“ (iPad) oder „Einsatzzentrale“ (Display) sein soll. Direkt geht es mit `#ipad` und `#display`.
 
+- Das Display würfelt eine Fallnummer aus. Der QR-Code öffnet auf den iPads denselben Fall, sonst die Nummer eintippen.
 - Teilnehmerzahl am Display einstellen, die Verteilung wird vorgeschlagen. Auch allein spielbar.
 - Ab 16 Personen werden die Akten geteilt: zwei Teams, verschiedene Beweisstücke, gemeinsamer Abschluss.
 - Eine Person leitet die Ermittlung. Ab 7 Personen gibt es auf Wunsch geheime Rollen.
@@ -16,6 +17,14 @@ Der Fall, das „Gymnasium an der Sieg“, alle Personen, die Bankfiliale am Mar
 Lösungsblatt und Lehrkraftcode sind nicht Teil dieses Repositorys; Lehrkräfte können sie bei Arne Loewenich erfragen.
 
 ## Was ist neu?
+
+**Version 2.0** (23.12.2026)
+
+- Vier verschiedene Fälle. Täter, Motiv, Spuren, Uhrzeiten und Codes wechseln.
+- Eine Fallnummer entscheidet, welcher Fall gespielt wird. Das Display würfelt sie aus.
+- Der QR-Code öffnet auf dem iPad gleich den richtigen Fall.
+- Neue Alibi-Fotos und neue Türuhren.
+- Spielstände bleiben je Fallnummer getrennt erhalten.
 
 **Version 1.2** (22.12.2026)
 
@@ -48,7 +57,7 @@ Konzept und Umsetzung: Arne Loewenich, Gymnasium Siegburg Alleestraße. Lizenz: 
 
 | Motiv | Urheber und Lizenz |
 |---|---|
-| Tisch im SV-Raum, Türterminal mit Handy, Eiscafé, vier Gegenstände und vier Rückenansichten der Verdächtigen, Schreibtisch | Eigene 3D-Renderings (Blender/Cycles, KI-gestützt), Arne Loewenich, CC BY-NC-SA 4.0. Fototexturen, Panoramen und gescannte Gegenstände: Poly Haven und ambientCG; Figuren: MakeHuman (alle gemeinfrei, CC0): [polyhaven.com](https://polyhaven.com/license), [ambientcg.com](https://docs.ambientcg.com/license/), [makehumancommunity.org](http://www.makehumancommunity.org) |
+| Tisch im SV-Raum, Türterminals mit Handy, vier Alibi-Fotos, vier Gegenstände und vier Rückenansichten der Verdächtigen, Schreibtisch | Eigene 3D-Renderings (Blender/Cycles, KI-gestützt), Arne Loewenich, CC BY-NC-SA 4.0. Fototexturen, Panoramen und gescannte Gegenstände: Poly Haven und ambientCG; Figuren: MakeHuman (alle gemeinfrei, CC0): [polyhaven.com](https://polyhaven.com/license), [ambientcg.com](https://docs.ambientcg.com/license/), [makehumancommunity.org](http://www.makehumancommunity.org) |
 | Stadtplan (schematisch), Belege, Chats, Protokolle | Eigene Grafik, Arne Loewenich, CC BY-NC-SA 4.0 |
 
 Fremde Fotos oder Marken sind nicht enthalten.
